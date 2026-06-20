@@ -5,8 +5,14 @@
         <title>Git Crash Course</title>
         <link rel="stylesheet" href="styles.css">
     </head>
-    <body>
+
+<body>
+
+    
         <img id="logo" src="logo.png" alt="A logo of Git, a version control system">
+
+
+    <div class="git explanation">
         <h1>Git Crash Course</h1>
         <p>Welcome to the Git Crash Course! This course will help you understand the basics of Git, a powerful version control system used by developers worldwide.</p>
         <h2>What is Git?</h2>
@@ -20,7 +26,7 @@
             <li><strong>Clone:</strong> Creating a copy of a repository on your local machine.</li>
             <li><strong>Push:</strong> Sending your committed changes to a remote repository.</li>
             <li><strong>Pull:</strong> Fetching and integrating changes from a remote repository
-    into your local repository.</li>
+            into your local repository.</li>
         </ul>
         <h2>Getting Started</h2>
         <p>To get started with Git, you'll need to install it on your computer. You can download Git from the official website: <a href="https://git-scm.com/downloads" target="_blank">https://git-scm.com/downloads</a>.</p>
@@ -37,7 +43,40 @@
             <li><code>git branch</code>: List, create, or delete branches.</li>
             <li><code>git merge [branch]</code>: Merge changes from one branch into another.</li>
         </ul>
+    </div>
+
+
+    <div class="branches explanation">
+            
+        <h1>Branches</h1>
+        <p>Branches are an essential feature of Git that allow you to work on different versions of your project simultaneously. By creating branches, you can develop new features, fix bugs, or experiment with changes without affecting the main codebase.</p>
+        <p>To create a new branch, use the command:</p>
+        <pre><code>git branch [branch-name]</code></pre>
+        <p>To switch to a different branch, use:</p>
+        <pre><code>git checkout [branch-name]</code></pre>
+        <p>To merge changes from one branch into another, first switch to the target branch and then use:</p>
+        <pre><code>git merge [branch-name]</code></pre>
+        <p>Remember to resolve any conflicts that may arise during the merge process.</p>
+        <p>For more advanced branching strategies, consider using Git Flow or GitHub Flow, which provide structured workflows for managing branches and releases.</p>
+        <p>In addition to branches, Git also allows you to tag specific points in your project's history. Tags are often used to mark release versions or important milestones. To create a tag, use the command:</p>
+        <pre><code>git tag [tag-name]</code></pre>
+        <p>To view all tags in your repository, use:</p>
+        <pre><code>git tag</code></pre>
+        <p>To push tags to a remote repository, use:</p>
+        <pre><code>git push origin [tag-name]</code></pre>
+        <p>To delete a tag, use:</p>
+        <pre><code>git tag -d [tag-name]</code></pre>
+        <p>To delete a tag from a remote repository, use:</p>
+        <pre><code>git push origin --delete [tag-name]</code></pre>
+        <p>By mastering branches and tags, you can effectively manage your project's development and maintain a clean and organized codebase.</p>   
+        <p>For more information on Git, you can refer to the official documentation: <a href="https://git-scm.com/doc" target="_blank">https://git-scm.com/doc</a>.</p>
+        <p>Additionally, there are many online resources, tutorials, and courses available to help you deepen your understanding of Git and its advanced features.</p>
+        <p>Remember, practice is key to becoming proficient with Git. The more you use it in your projects, the more comfortable you'll become with its commands and workflows.</p>
+        <p>Don't hesitate to explore different Git workflows and experiment with branching strategies to find what works best for your team and project.</p>    
+        
+    </div>
+    
         <h2>Conclusion</h2>
         <p>This crash course has provided you with an overview of Git and its key concepts. With practice and experience, you'll become proficient in using Git for version control in your projects. Happy coding!</p>
-    </body>
+</body>
 </html>
